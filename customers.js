@@ -42,6 +42,8 @@ app.post("/customer", (req, res) => {
   var newCustomer = {
     name: req.body.name,
     email: req.body.email,
+    age: req.body.age,
+    address: req.body.address,
   };
 
   let customer = new Customer(newCustomer);
